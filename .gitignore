@@ -21,3 +21,15 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+# Python virtual environment
+ai-service/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated ML models
+ai-service/models/*.pkl
+
+# Environment variables
+.env
